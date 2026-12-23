@@ -1,0 +1,17 @@
+{
+  "suites": {
+    "smoke": {
+      "description": "Quick checks that the demo API is alive",
+      "files": ["sample-tests/smoke.test.js"]
+    },
+    "orders": {
+      "description": "Order totals and discounts. One test fails because of a bug planted on purpose",
+      "files": ["sample-tests/orders.test.js"]
+    }
+  },
+  "apis": {
+    "users": { "url": "http://127.0.0.1:4300/users", "slowAfterMs": 500 },
+    "orders": { "url": "http://127.0.0.1:4300/orders", "slowAfterMs": 500 },
+    "payments": { "url": "http://127.0.0.1:4300/payments", "slowAfterMs": 500 }
+  }
+}
